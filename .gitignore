@@ -1,0 +1,14 @@
+build/
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.tga
+*.ppm
+*.pgm
+*.gif
+*.webp
+.vscode/
+.idea/
+cmake-build-*/
+
